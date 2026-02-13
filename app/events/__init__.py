@@ -1,2 +1,0 @@
-# Events package for broadcasting
-
